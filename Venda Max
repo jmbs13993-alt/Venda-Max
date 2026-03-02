@@ -1,0 +1,21 @@
+Click on the build steps for details.
+Preparing build machine
+26s
+Fetching app sources
+1s
+Build APK
+< 1s
+
+
+
+Show command
+/var/folders/w2/rrf5p87d1bbfyphxc7jdnyvh0000gn/T/build_script_2_1_cmd36eyf: line 3: ./gradlew: No such file or directory
+
+
+Build failed :|
+Step 2 script `Build APK` exited with status code 127
+Publishing
+< 1s
+Cleaning up
+< 1s
+Step 2 script `Build APK` exited with status code 127
